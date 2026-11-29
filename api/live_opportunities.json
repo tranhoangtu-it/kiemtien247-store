@@ -1,0 +1,374 @@
+{
+  "updated_at": "2026-11-29T12:57:00.735546+00:00",
+  "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
+  "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
+  "top_trends": [
+    {
+      "title": "Hệ Sinh Thái Tự Động Hóa Kinh Doanh Số & AI 2026",
+      "source": "KiemTien247 Flagship",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 100.0
+    },
+    {
+      "title": "erkamyaman/rust-anything (Rust)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
+      "title": "4lwayz/portwatch-vi (JavaScript)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
+      "title": "EL4CTEO/fast-anything (Rust)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
+      "title": "30 minutes, they said 😅",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "One Developer, Five Roles",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "I put a ghost on Kiro's Approve button",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Per My Last Email.",
+      "source": "Dev.to Builder Trends",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "source": "Hacker News Global",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.45
+    }
+  ],
+  "live_cash_opportunities": [
+    {
+      "stream_type": "hn_freelance",
+      "title": "Ask HN: Who is hiring? (October 2025)",
+      "platform": "Hacker News Hiring/Freelance",
+      "reward_text": "Direct Founder USD Contract",
+      "estimated_usd": 1500.0,
+      "url": "https://news.ycombinator.com/item?id=45438503",
+      "difficulty": "Freelance / Contract"
+    },
+    {
+      "stream_type": "hn_freelance",
+      "title": "Ask HN: Who is hiring? (September 2025)",
+      "platform": "Hacker News Hiring/Freelance",
+      "reward_text": "Direct Founder USD Contract",
+      "estimated_usd": 1500.0,
+      "url": "https://news.ycombinator.com/item?id=45093192",
+      "difficulty": "Freelance / Contract"
+    },
+    {
+      "stream_type": "hn_freelance",
+      "title": "Ask HN: Who is hiring? (August 2025)",
+      "platform": "Hacker News Hiring/Freelance",
+      "reward_text": "Direct Founder USD Contract",
+      "estimated_usd": 1500.0,
+      "url": "https://news.ycombinator.com/item?id=44757794",
+      "difficulty": "Freelance / Contract"
+    },
+    {
+      "stream_type": "hn_freelance",
+      "title": "Ask HN: Who is hiring? (July 2025)",
+      "platform": "Hacker News Hiring/Freelance",
+      "reward_text": "Direct Founder USD Contract",
+      "estimated_usd": 1500.0,
+      "url": "https://news.ycombinator.com/item?id=44434576",
+      "difficulty": "Freelance / Contract"
+    },
+    {
+      "stream_type": "hn_freelance",
+      "title": "Ask HN: Who is hiring? (June 2025)",
+      "platform": "Hacker News Hiring/Freelance",
+      "reward_text": "Direct Founder USD Contract",
+      "estimated_usd": 1500.0,
+      "url": "https://news.ycombinator.com/item?id=44159528",
+      "difficulty": "Freelance / Contract"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$225 USD Bounty",
+      "estimated_usd": 225.0,
+      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$225 USD (Label: bounty)",
+      "estimated_usd": 225.0,
+      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$200 USD Bounty",
+      "estimated_usd": 200.0,
+      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$200 USD (Label: bounty)",
+      "estimated_usd": 200.0,
+      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$175 USD Bounty",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$175 USD Bounty",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$150 USD Bounty",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$150 USD (Label: bounty)",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$125 USD Bounty",
+      "estimated_usd": 125.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$100 USD Bounty",
+      "estimated_usd": 100.0,
+      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$100 USD (Label: bounty)",
+      "estimated_usd": 100.0,
+      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$75 USD Bounty",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$75 USD Bounty",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\"",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Show escrow v3 and v4 payments on the builder record",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$40 USD Bounty",
+      "estimated_usd": 40.0,
+      "url": "https://github.com/agenticgigs/skills/issues/12",
+      "difficulty": "Lập trình / AI Coding"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset='utf-8'/><meta name='viewport' content='width=device-width,initial-scale=1'/><style>body{font-family:'Segoe UI',system-ui,sans-serif;background:#030712;color:#f8fafc;margin:0;padding:24px;line-height:1.55;}.wrap{max-width:940px;margin:0 auto;}.card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:20px;margin-bottom:16px;}input,select,textarea,button{width:100%;padding:10px;border-radius:8px;border:1px solid #334155;background:#020617;color:#f8fafc;margin:6px 0 10px;box-sizing:border-box;}button,.btn{display:inline-block;width:auto;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;border:none;cursor:pointer;background:#1e293b;color:#f8fafc;margin-right:6px;}.primary,button.primary{background:#10b981;color:#022c22;}table{width:100%;border-collapse:collapse;}th,td{border:1px solid #1e293b;padding:8px;text-align:left;}@media print{.no-print{display:none;}body{background:#fff;color:#000;}}</style><title>Trình Kiến Tạo Câu Lệnh AI Chuyên Nghiệp (Prompt Architect)</title></head><body><div class="wrap">
+        <p><a href="index.html" style="color:#38bdf8;">&larr; 5 Công Cụ Miễn Phí</a></p>
+        <div class="card"><h1>AI Prompt Architect — Tự Động Viết Câu Lệnh Chuẩn Chuyên Gia</h1>
+        <label>Vai trò AI</label><input id="role" value="Chiến lược gia Kinh doanh Sản phẩm Số &amp; Marketing Tăng trưởng"/>
+        <label>Mục tiêu nhiệm vụ</label><input id="task" value="Viết kế hoạch ra mắt khóa học/ebook vốn $0 thu 1,000 USD tháng đầu"/>
+        <label>Đối tượng khách hàng</label><input id="aud" value="Freelancer, Chủ shop và Nhà sáng tạo nội dung tại Việt Nam"/>
+        <label>Định dạng đầu ra</label><select id="fmt"><option>Bảng hành động từng bước + Kịch bản mẫu</option><option>Chuỗi 5 bài đăng chuyển đổi cao</option><option>Kịch bản Video ngắn 45 giây (Hook 3s)</option></select>
+        <button class="primary" onclick="buildP()">Tạo &amp; Copy Prompt</button>
+        <textarea id="pOut" rows="6"></textarea></div>
+        
+        <div class="card" style="margin-top:22px;border-color:rgba(16,185,129,0.45);">
+          <h3 style="margin-top:0;color:#6ee7b7;">Công cụ miễn phí 100% — Muốn tự động hóa toàn bộ?</h3>
+          <p style="color:#94a3b8;font-size:14px;">Sở hữu bộ 50+ Mega-Prompts &amp; Notion OS ($19) hoặc Hệ thống Web Tự Động White-Label ($49) để gắn thương hiệu riêng và thu tiền qua VietQR.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+            <div>
+              <a class="btn primary" href="../products/hero-ai-solo-starter-vault.html">Mở Gói Khởi Động ($19)</a>
+              <a class="btn" href="../products/hero-turnkey-passive-income-os.html">Bản Quyền White-Label ($49)</a>
+              <a class="btn" href="../compare/index.html">So Sánh Công Cụ AI/SaaS</a>
+            </div>
+            <img src="https://img.vietqr.io/image/VCB-9946611993-compact2.png?amount=99000&amp;addInfo=TIP%20KT247&amp;accountName=TRAN%20HOANG%20TU" alt="Tip VietQR" style="max-width:110px;background:#fff;padding:4px;border-radius:8px;" />
+          </div>
+        </div></div><script>
+        function buildP(){const s='Hãy đóng vai '+role.value+'.\nNhiệm vụ của bạn: '+task.value+'.\nĐối tượng mục tiêu: '+aud.value+'.\nYêu cầu định dạng đầu ra: '+fmt.value+'.\nHãy trình bày cụ thể, thực tế, có số liệu và lời kêu gọi hành động rõ ràng.';pOut.value=s;if(navigator.clipboard)navigator.clipboard.writeText(s);}
+        buildP();</script></body></html>

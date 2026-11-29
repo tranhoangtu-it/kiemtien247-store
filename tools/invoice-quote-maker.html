@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset='utf-8'/><meta name='viewport' content='width=device-width,initial-scale=1'/><style>body{font-family:'Segoe UI',system-ui,sans-serif;background:#030712;color:#f8fafc;margin:0;padding:24px;line-height:1.55;}.wrap{max-width:940px;margin:0 auto;}.card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:20px;margin-bottom:16px;}input,select,textarea,button{width:100%;padding:10px;border-radius:8px;border:1px solid #334155;background:#020617;color:#f8fafc;margin:6px 0 10px;box-sizing:border-box;}button,.btn{display:inline-block;width:auto;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;border:none;cursor:pointer;background:#1e293b;color:#f8fafc;margin-right:6px;}.primary,button.primary{background:#10b981;color:#022c22;}table{width:100%;border-collapse:collapse;}th,td{border:1px solid #1e293b;padding:8px;text-align:left;}@media print{.no-print{display:none;}body{background:#fff;color:#000;}}</style><title>Tạo Báo Giá &amp; Hóa Đơn Freelancer A4 PDF Miễn Phí</title></head><body><div class="wrap">
+        <p class="no-print"><a href="index.html" style="color:#38bdf8;">&larr; 5 Công Cụ Miễn Phí</a></p>
+        <div class="card"><h1>BÁO GIÁ / HÓA ĐƠN DỊCH VỤ CHUYÊN NGHIỆP</h1>
+        <div class="no-print"><label>Tên bên cung cấp / Freelancer</label><input id="seller" value="KiemTien247 Digital Studio"/>
+        <label>Tên khách hàng / Doanh nghiệp</label><input id="client" value="Công ty TNHH ABC"/>
+        <label>Hạng mục 1 &amp; Giá (VNĐ)</label><input id="i1" value="Thiết kế Hệ thống Bán hàng Tự động"/><input id="p1" type="number" value="1500000"/>
+        <label>Hạng mục 2 &amp; Giá (VNĐ)</label><input id="i2" value="Tích hợp Thanh toán VietQR &amp; Giao file tự động"/><input id="p2" type="number" value="1050000"/>
+        <button class="primary" onclick="calc();window.print()">In / Xuất PDF A4 Ngay</button></div>
+        <table><thead><tr><th>Hạng mục</th><th>Thành tiền (VNĐ)</th></tr></thead>
+        <tbody id="invBody"></tbody><tfoot><tr><th>TỔNG CỘNG</th><th id="invTot">0 VNĐ</th></tr></tfoot></table></div>
+        <div class="no-print">
+        <div class="card" style="margin-top:22px;border-color:rgba(16,185,129,0.45);">
+          <h3 style="margin-top:0;color:#6ee7b7;">Công cụ miễn phí 100% — Muốn tự động hóa toàn bộ?</h3>
+          <p style="color:#94a3b8;font-size:14px;">Sở hữu bộ 50+ Mega-Prompts &amp; Notion OS ($19) hoặc Hệ thống Web Tự Động White-Label ($49) để gắn thương hiệu riêng và thu tiền qua VietQR.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+            <div>
+              <a class="btn primary" href="../products/hero-ai-solo-starter-vault.html">Mở Gói Khởi Động ($19)</a>
+              <a class="btn" href="../products/hero-turnkey-passive-income-os.html">Bản Quyền White-Label ($49)</a>
+              <a class="btn" href="../compare/index.html">So Sánh Công Cụ AI/SaaS</a>
+            </div>
+            <img src="https://img.vietqr.io/image/VCB-9946611993-compact2.png?amount=99000&amp;addInfo=TIP%20KT247&amp;accountName=TRAN%20HOANG%20TU" alt="Tip VietQR" style="max-width:110px;background:#fff;padding:4px;border-radius:8px;" />
+          </div>
+        </div></div></div><script>
+        function calc(){const a=Number(p1.value||0),b=Number(p2.value||0);invBody.innerHTML='<tr><td>'+i1.value+'</td><td>'+a.toLocaleString()+' VNĐ</td></tr><tr><td>'+i2.value+'</td><td>'+b.toLocaleString()+' VNĐ</td></tr>';invTot.textContent=(a+b).toLocaleString()+' VNĐ';}
+        [i1,p1,i2,p2].forEach(e=>e.addEventListener('input',calc));calc();</script></body></html>
