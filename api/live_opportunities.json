@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:33:28.346350+00:00",
+  "updated_at": "2026-11-29T23:03:49.065909+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -300,6 +300,24 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$175 USD (Label: bounty)",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$175 USD Bounty",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
       "platform": "GitHub / Algora.io",
       "reward_text": "$150 USD Bounty",
@@ -336,38 +354,20 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$125 USD Bounty",
-      "estimated_usd": 125.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
-      "difficulty": "Lập trình / AI Coding"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$100 USD Bounty",
-      "estimated_usd": 100.0,
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
-      "difficulty": "Lập trình / AI Coding"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)",
+      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
       "platform": "GitHub Open Bounty",
-      "reward_text": "$100 USD (Label: bounty)",
-      "estimated_usd": 100.0,
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
+      "reward_text": "$150 USD (Label: bounty)",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
       "difficulty": "Dev / Open-Source"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof",
+      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
       "platform": "GitHub / Algora.io",
-      "reward_text": "$75 USD Bounty",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
+      "reward_text": "$150 USD Bounty",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
       "difficulty": "Lập trình / AI Coding"
     }
   ]
