@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:32:01.129505+00:00",
+  "updated_at": "2026-11-29T21:02:26.373215+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -33,6 +33,13 @@
     },
     {
       "title": "alesha-pro/llm.asm (Assembly)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
+      "title": "alesha-pro/llm.asm (Python)",
       "source": "GitHub Rising OSS",
       "geo": "GLOBAL",
       "category": "AI & Automation",
@@ -131,13 +138,6 @@
     },
     {
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "source": "Hacker News Global",
-      "geo": "GLOBAL",
-      "category": "AI & Automation",
-      "composite_score": 97.45
-    },
-    {
-      "title": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury",
       "source": "Hacker News Global",
       "geo": "GLOBAL",
       "category": "AI & Automation",
