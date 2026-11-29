@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:59:35.744070+00:00",
+  "updated_at": "2026-11-29T17:29:55.809422+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -192,6 +192,24 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$300 USD Bounty",
+      "estimated_usd": 300.0,
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$300 USD (Label: bounty)",
+      "estimated_usd": 300.0,
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
       "platform": "GitHub / Algora.io",
       "reward_text": "$225 USD Bounty",
@@ -246,6 +264,42 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$175 USD Bounty",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$175 USD Bounty",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$175 USD (Label: bounty)",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$175 USD (Label: bounty)",
+      "estimated_usd": 175.0,
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
       "platform": "GitHub / Algora.io",
       "reward_text": "$150 USD Bounty",
@@ -260,6 +314,24 @@
       "reward_text": "$150 USD (Label: bounty)",
       "estimated_usd": 150.0,
       "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1",
+      "difficulty": "Dev / Open-Source"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)",
+      "platform": "GitHub / Algora.io",
+      "reward_text": "$150 USD Bounty",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2",
+      "difficulty": "Lập trình / AI Coding"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$150 USD (Label: bounty)",
+      "estimated_usd": 150.0,
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2",
       "difficulty": "Dev / Open-Source"
     },
     {
@@ -297,78 +369,6 @@
       "estimated_usd": 75.0,
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
       "difficulty": "Lập trình / AI Coding"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$75 USD Bounty",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2",
-      "difficulty": "Lập trình / AI Coding"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[radar] SN open bounty 2026-11-28T15:24",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\"",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "Show escrow v3 and v4 payments on the builder record",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
-      "difficulty": "Dev / Open-Source"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[radar] SN open bounty 2026-11-29T15:26",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
-      "difficulty": "Dev / Open-Source"
     }
   ]
 }
