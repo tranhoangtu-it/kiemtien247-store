@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:58:21.171496+00:00",
+  "updated_at": "2026-11-29T15:28:40.612229+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -363,12 +363,12 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$40 USD Bounty",
-      "estimated_usd": 40.0,
-      "url": "https://github.com/agenticgigs/skills/issues/12",
-      "difficulty": "Lập trình / AI Coding"
+      "title": "[radar] SN open bounty 2026-11-29T15:26",
+      "platform": "GitHub Open Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
+      "difficulty": "Dev / Open-Source"
     }
   ]
 }
