@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:53:55.683185+00:00",
+  "updated_at": "2026-11-30T06:24:42.289627+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -219,12 +219,21 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[sybil-solutions/local-ai-registry ★509] Bounty $50: recipe for Intel Arc B580 12 GB",
+      "title": "[Scottcjn/rustchain-bounties ★281] [EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13949",
+      "difficulty": "Open-Source PR (★281)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[sybil-solutions/local-ai-registry ★510] Bounty $50: recipe for Intel Arc B580 12 GB",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/sybil-solutions/local-ai-registry/issues/216",
-      "difficulty": "Open-Source PR (★509)"
+      "difficulty": "Open-Source PR (★510)"
     },
     {
       "stream_type": "github_bounty",
@@ -359,15 +368,6 @@
       "reward_text": "Thỏa thuận USD Remote",
       "estimated_usd": 2000.0,
       "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Senior Data Engineer - Real Estate — Truelogic Software",
-      "platform": "RemoteOK Global",
-      "reward_text": "Thỏa thuận USD Remote",
-      "estimated_usd": 2000.0,
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
       "difficulty": "Remote Contract / Full-time"
     }
   ]
