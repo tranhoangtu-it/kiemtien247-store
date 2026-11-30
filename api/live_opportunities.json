@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:34:47.019321+00:00",
+  "updated_at": "2026-11-30T00:46:50.357689+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -192,183 +192,183 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$300 USD Bounty",
-      "estimated_usd": 300.0,
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
-      "difficulty": "Lập trình / AI Coding"
+      "title": "[XHToken/Spark-X2.6 ★947] HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/XHToken/Spark-X2.6/issues/32",
+      "difficulty": "Open-Source PR (★947)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$300 USD (Label: bounty)",
-      "estimated_usd": 300.0,
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
-      "difficulty": "Dev / Open-Source"
+      "title": "[mergeos-bounties/mergeos ★139] [300 MRG per PR] Test submitted PRs and verify bounty evidence",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/mergeos-bounties/mergeos/issues/64",
+      "difficulty": "Open-Source PR (★139)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$225 USD Bounty",
-      "estimated_usd": 225.0,
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2",
-      "difficulty": "Lập trình / AI Coding"
+      "title": "[sybil-solutions/local-ai-registry ★507] Bounty $50: recipe for Intel Arc B580 12 GB",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/216",
+      "difficulty": "Open-Source PR (★507)"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$225 USD (Label: bounty)",
-      "estimated_usd": 225.0,
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Software Engineer - Backend — Sardine",
+      "platform": "RemoteOK Global",
+      "reward_text": "$3,000,000 - $5,000,000/năm",
+      "estimated_usd": 416666.67,
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$200 USD Bounty",
-      "estimated_usd": 200.0,
-      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Founding Engineer — 3Y Health",
+      "platform": "RemoteOK Global",
+      "reward_text": "$150,000 - $200,000/năm",
+      "estimated_usd": 16666.67,
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$200 USD (Label: bounty)",
-      "estimated_usd": 200.0,
-      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Senior Software Engineer — 3Y Health",
+      "platform": "RemoteOK Global",
+      "reward_text": "$150,000 - $200,000/năm",
+      "estimated_usd": 16666.67,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$175 USD Bounty",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Senior Data Engineer — Lemon.io",
+      "platform": "RemoteOK Global",
+      "reward_text": "$50,000 - $140,000/năm",
+      "estimated_usd": 11666.67,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$175 USD Bounty",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Director, Sales - Retail Merchandising Analytics — NielsenIQ",
+      "platform": "RemoteOK Global",
+      "reward_text": "$117,500 - $130,000/năm",
+      "estimated_usd": 10833.33,
+      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$175 USD Bounty",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Client Manager, Retail Collaboration — NielsenIQ",
+      "platform": "RemoteOK Global",
+      "reward_text": "$83,700 - $95,000/năm",
+      "estimated_usd": 7916.67,
+      "url": "https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$175 USD Bounty",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Principal AI translation architect 200 languages Rust — Travoom",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$175 USD (Label: bounty)",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Senior Solution Engineer — Snowflake",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$175 USD (Label: bounty)",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Senior Software Engineer, Cloud Networking — Vultr",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$175 USD (Label: bounty)",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote — Truelogic Software",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$175 USD Bounty",
-      "estimated_usd": 175.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Senior Data Engineer - Real Estate — Truelogic Software",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$150 USD Bounty",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Senior Data Engineer - Real Estate - Brazil — Truelogic Software",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$150 USD (Label: bounty)",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "remote_gig",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising — Truelogic Software",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$150 USD Bounty",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "remote_gig",
+      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production — Truelogic Software",
+      "platform": "RemoteOK Global",
+      "reward_text": "Thỏa thuận USD Remote",
+      "estimated_usd": 2000.0,
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
+      "difficulty": "Remote Contract / Full-time"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$150 USD (Label: bounty)",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "bug_bounty",
+      "title": "Public Bug Bounty Scope: *app.simple-reports.com",
+      "platform": "HackerOne / Bugcrowd Public Scope",
+      "reward_text": "$100 - $5,000+ / Valid Report",
+      "estimated_usd": 500.0,
+      "url": "https://hackerone.com/directory/programs?query=app.simple-reports.com",
+      "difficulty": "An toàn thông tin / Web Security"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
-      "platform": "GitHub Open Bounty",
-      "reward_text": "$150 USD (Label: bounty)",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
-      "difficulty": "Dev / Open-Source"
+      "stream_type": "bug_bounty",
+      "title": "Public Bug Bounty Scope: *.arloxcld.com",
+      "platform": "HackerOne / Bugcrowd Public Scope",
+      "reward_text": "$100 - $5,000+ / Valid Report",
+      "estimated_usd": 500.0,
+      "url": "https://hackerone.com/directory/programs?query=arloxcld.com",
+      "difficulty": "An toàn thông tin / Web Security"
     },
     {
-      "stream_type": "github_bounty",
-      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
-      "platform": "GitHub / Algora.io",
-      "reward_text": "$150 USD Bounty",
-      "estimated_usd": 150.0,
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
-      "difficulty": "Lập trình / AI Coding"
+      "stream_type": "bug_bounty",
+      "title": "Public Bug Bounty Scope: *-prod.arlo.com",
+      "platform": "HackerOne / Bugcrowd Public Scope",
+      "reward_text": "$100 - $5,000+ / Valid Report",
+      "estimated_usd": 500.0,
+      "url": "https://hackerone.com/directory/programs?query=-prod.arlo.com",
+      "difficulty": "An toàn thông tin / Web Security"
     }
   ]
 }
