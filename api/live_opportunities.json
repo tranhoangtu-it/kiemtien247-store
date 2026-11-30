@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:34:32.719499+00:00",
+  "updated_at": "2026-11-30T12:43:44.500586+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -272,6 +272,15 @@
       "difficulty": "Open-Source PR (★719)"
     },
     {
+      "stream_type": "github_bounty",
+      "title": "[sybil-solutions/local-ai-registry ★512] Bounty $50: recipe for RX 7900 XTX 24 GB",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$50 USD (Label: bounty)",
+      "estimated_usd": 50.0,
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/219",
+      "difficulty": "Open-Source PR (★512)"
+    },
+    {
       "stream_type": "remote_gig",
       "title": "Software Engineer - Backend — Sardine",
       "platform": "RemoteOK Global",
@@ -359,15 +368,6 @@
       "reward_text": "$32,000 - $38,000/năm",
       "estimated_usd": 3166.67,
       "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Principal AI translation architect 200 languages Rust — Travoom",
-      "platform": "RemoteOK Global",
-      "reward_text": "Thỏa thuận USD Remote",
-      "estimated_usd": 2000.0,
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
       "difficulty": "Remote Contract / Full-time"
     }
   ]
