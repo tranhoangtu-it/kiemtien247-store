@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:29:16.156413+00:00",
+  "updated_at": "2026-11-30T10:00:04.415075+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -228,6 +228,33 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
+      "difficulty": "Open-Source PR (★567)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[HHS/simpler-grants-gov ★221] Create general use PaginatedTable component",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/HHS/simpler-grants-gov/issues/8011",
+      "difficulty": "Open-Source PR (★221)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 4 linked question(s)",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5984",
+      "difficulty": "Open-Source PR (★567)"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "[sybil-solutions/local-ai-registry ★512] Bounty $50: recipe for Intel Arc B580 12 GB",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
@@ -341,33 +368,6 @@
       "reward_text": "Thỏa thuận USD Remote",
       "estimated_usd": 2000.0,
       "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Senior Solution Engineer — Snowflake",
-      "platform": "RemoteOK Global",
-      "reward_text": "Thỏa thuận USD Remote",
-      "estimated_usd": 2000.0,
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Senior Software Engineer, Cloud Networking — Vultr",
-      "platform": "RemoteOK Global",
-      "reward_text": "Thỏa thuận USD Remote",
-      "estimated_usd": 2000.0,
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote — Truelogic Software",
-      "platform": "RemoteOK Global",
-      "reward_text": "Thỏa thuận USD Remote",
-      "estimated_usd": 2000.0,
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
       "difficulty": "Remote Contract / Full-time"
     }
   ]
