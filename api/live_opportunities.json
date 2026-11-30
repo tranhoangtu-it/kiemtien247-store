@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:23:04.337605+00:00",
+  "updated_at": "2026-11-30T19:54:34.928038+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -273,6 +273,33 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
+      "difficulty": "Open-Source PR (★567)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6032",
+      "difficulty": "Open-Source PR (★567)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 4 linked question(s)",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$75 USD (Label: bounty)",
+      "estimated_usd": 75.0,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/4998",
+      "difficulty": "Open-Source PR (★567)"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "[sybil-solutions/local-ai-registry ★515] Bounty $50: recipe for Intel Arc B580 12 GB",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
@@ -282,12 +309,12 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[copperheadhq/copperhead ★721] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
+      "title": "[copperheadhq/copperhead ★722] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "difficulty": "Open-Source PR (★721)"
+      "difficulty": "Open-Source PR (★722)"
     },
     {
       "stream_type": "github_bounty",
@@ -341,33 +368,6 @@
       "reward_text": "$50,000 - $140,000/năm",
       "estimated_usd": 11666.67,
       "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Director, Sales - Retail Merchandising Analytics — NielsenIQ",
-      "platform": "RemoteOK Global",
-      "reward_text": "$117,500 - $130,000/năm",
-      "estimated_usd": 10833.33,
-      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Client Manager, Retail Collaboration — NielsenIQ",
-      "platform": "RemoteOK Global",
-      "reward_text": "$83,700 - $95,000/năm",
-      "estimated_usd": 7916.67,
-      "url": "https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Field Service Engineers Midlands — Tomra",
-      "platform": "RemoteOK Global",
-      "reward_text": "$32,000 - $38,000/năm",
-      "estimated_usd": 3166.67,
-      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
       "difficulty": "Remote Contract / Full-time"
     }
   ]
