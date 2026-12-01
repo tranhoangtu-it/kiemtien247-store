@@ -8,6 +8,13 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] muse charm</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-muse-charm-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4137</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'muse charm'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-muse-charm-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] Michael Caine Has Died</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-michael-caine-has-died-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-4130</guid>
@@ -83,13 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-4060</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'michael caine'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-michael-caine-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] michael caine</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-michael-caine-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4053</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'michael caine'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-michael-caine-ebook</description>
     </item>
   </channel>
 </rss>
