@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:16:56.715771+00:00",
+  "updated_at": "2026-12-01T05:48:09.349404+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -318,30 +318,30 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[sybil-solutions/local-ai-registry ★515] Bounty $50: recipe for Intel Arc B580 12 GB",
+      "title": "[sybil-solutions/local-ai-registry ★516] Bounty $50: recipe for Intel Arc B580 12 GB",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/sybil-solutions/local-ai-registry/issues/216",
-      "difficulty": "Open-Source PR (★515)"
+      "difficulty": "Open-Source PR (★516)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[copperheadhq/copperhead ★729] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
+      "title": "[copperheadhq/copperhead ★730] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "difficulty": "Open-Source PR (★729)"
+      "difficulty": "Open-Source PR (★730)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[sybil-solutions/local-ai-registry ★515] Bounty $50: recipe for RX 7900 XTX 24 GB",
+      "title": "[sybil-solutions/local-ai-registry ★516] Bounty $50: recipe for RX 7900 XTX 24 GB",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/sybil-solutions/local-ai-registry/issues/219",
-      "difficulty": "Open-Source PR (★515)"
+      "difficulty": "Open-Source PR (★516)"
     },
     {
       "stream_type": "remote_gig",
