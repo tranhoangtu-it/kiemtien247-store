@@ -8,6 +8,20 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] delivery</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-delivery-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-3752</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'delivery'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-delivery-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] fitness</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-fitness-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-3745</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'fitness'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-fitness-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] Hetzner Inference API</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-hetzner-inference-api-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-3738</guid>
@@ -76,20 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-3675</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'las vegas weather'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-las-vegas-weather-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] grok build</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-grok-build-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-3668</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'grok build'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-grok-build-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] nguyễn thị oanh</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-nguyen-thi-oanh-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-3661</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'nguyễn thị oanh'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-nguyen-thi-oanh-ebook</description>
     </item>
   </channel>
 </rss>
