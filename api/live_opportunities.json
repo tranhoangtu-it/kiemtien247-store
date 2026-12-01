@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:25:06.821729+00:00",
+  "updated_at": "2026-12-01T16:56:45.262333+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -445,20 +445,20 @@
     },
     {
       "stream_type": "github_bounty",
+      "title": "[Expensify/App ★5115] #70080 [$250] Reports - Back button on report view returns to different scroll position",
+      "platform": "Expensify GitHub Bounty (Upwork USD)",
+      "reward_text": "$250 USD",
+      "estimated_usd": 250.0,
+      "url": "https://github.com/Expensify/App/issues/70080",
+      "difficulty": "React Native / TS (★5,115)"
+    },
+    {
+      "stream_type": "github_bounty",
       "title": "[Expensify/App ★5115] #107808 [$250] Reports- Tap back button on RHP navigate to thread instead of Spend - Expenses",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
       "url": "https://github.com/Expensify/App/issues/107808",
-      "difficulty": "React Native / TS (★5,115)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5115] #106630 [$250] Members - Removed user with secondary login is shown as \"already a member\" in search list",
-      "platform": "Expensify GitHub Bounty (Upwork USD)",
-      "reward_text": "$250 USD",
-      "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106630",
       "difficulty": "React Native / TS (★5,115)"
     }
   ]
