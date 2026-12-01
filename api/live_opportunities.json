@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:28:27.576473+00:00",
+  "updated_at": "2026-12-01T18:00:00.277718+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -445,20 +445,20 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5115] #106793 [$250] Travel card -\"Let's make sure it's you\" page is displayed after tapping back arrow",
+      "title": "[Expensify/App ★5115] #108281 [$250] [Sentry: APP-PPW] TrackExpense submits empty draft expense and returns 666 (Missing currency)",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106793",
+      "url": "https://github.com/Expensify/App/issues/108281",
       "difficulty": "React Native / TS (★5,115)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5115] #106782 [$250] Web - App does not goes through the sign on page after press Invalidate",
+      "title": "[Expensify/App ★5115] #106630 [$250] Members - Removed user with secondary login is shown as \"already a member\" in search list",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106782",
+      "url": "https://github.com/Expensify/App/issues/106630",
       "difficulty": "React Native / TS (★5,115)"
     }
   ]
