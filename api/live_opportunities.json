@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:55:55.709988+00:00",
+  "updated_at": "2026-12-01T09:27:24.032002+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -353,21 +353,21 @@
       "difficulty": "Open-Source PR (★516)"
     },
     {
+      "stream_type": "github_bounty",
+      "title": "[nextcloud/mail ★1065] Email accounts colors: Make sure there are no color conflicts",
+      "platform": "GitHub Verified Bounty",
+      "reward_text": "$5 USD (Label: bounty)",
+      "estimated_usd": 5.0,
+      "url": "https://github.com/nextcloud/mail/issues/486",
+      "difficulty": "Open-Source PR (★1,065)"
+    },
+    {
       "stream_type": "remote_gig",
       "title": "Software Engineer - Backend — Sardine",
       "platform": "RemoteOK Global",
       "reward_text": "$3,000,000 - $5,000,000/năm",
       "estimated_usd": 416666.67,
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "difficulty": "Remote Contract / Full-time"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Founding Engineer — 3Y Health",
-      "platform": "RemoteOK Global",
-      "reward_text": "$150,000 - $200,000/năm",
-      "estimated_usd": 16666.67,
-      "url": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
       "difficulty": "Remote Contract / Full-time"
     }
   ]
