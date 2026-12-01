@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-01T14:10:57.445451+00:00",
+  "updated_at": "2026-12-01T14:18:47.795723+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
+  "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
   "top_trends": [
     {
       "title": "Hệ Sinh Thái Tự Động Hóa Kinh Doanh Số & AI 2026",
@@ -146,6 +147,213 @@
   ],
   "live_cash_opportunities": [
     {
+      "stream_type": "bug_bounty",
+      "title": "OpenSea Managed Bug Bounty Program — GitHub Scope: ProjectOpenSea/seaport",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $3,000,000 USD",
+      "estimated_usd": 50000.0,
+      "url": "https://bugcrowd.com/engagements/opensea",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Fireblocks MPC Managed Bug Bounty Engagement — GitHub Scope: fireblocks/mpc-lib",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $150,000 USD",
+      "estimated_usd": 50000.0,
+      "url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Auth0 by Okta — GitHub Scope: auth0/auth0.js, auth0/lock",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $50,000 USD",
+      "estimated_usd": 50000.0,
+      "url": "https://bugcrowd.com/engagements/auth0-okta",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "NLnet Foundation — NGI Zero Commons Fund (€5,000 - €50,000 EUR Không Hoàn Lại)",
+      "platform": "NLnet Foundation (EU)",
+      "reward_text": "€5,000 - €50,000 EUR Grant",
+      "estimated_usd": 25000.0,
+      "url": "https://nlnet.nl/commonsfund/",
+      "difficulty": "Proposal kỹ thuật OSS ngắn gọn"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Aiven Managed Bug Bounty — GitHub Scope: Aiven-Open, Aiven",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $25,000 USD",
+      "estimated_usd": 25000.0,
+      "url": "https://bugcrowd.com/engagements/aiven-mbb-og",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Pinterest — GitHub Scope: pinterest",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $25,000 USD",
+      "estimated_usd": 25000.0,
+      "url": "https://bugcrowd.com/engagements/pinterest",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "Sherlock Web3 Competitive Security Audits — Cuộc thi săn bug trả USDC theo mức độ nghiêm trọng",
+      "platform": "Sherlock Audits",
+      "reward_text": "$15,000 - $200,000 USDC / Contest",
+      "estimated_usd": 15000.0,
+      "url": "https://app.sherlock.xyz/audits/contests",
+      "difficulty": "Security Static Review / Smart Contracts"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Electroneum Legacy Blockchain: EOL — GitHub Scope: electroneum/electroneum",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $12,000 USD",
+      "estimated_usd": 12000.0,
+      "url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain — GitHub Scope: electroneum/electroneum-sc",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $12,000 USD",
+      "estimated_usd": 12000.0,
+      "url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "FLOSS/fund — $1,000,000/năm Open-Source Grant (Min $10,000, dùng funding.json v1.1.0)",
+      "platform": "FLOSS/fund (dir.floss.fund)",
+      "reward_text": "$10,000 - $100,000+ USD Grant",
+      "estimated_usd": 10000.0,
+      "url": "https://dir.floss.fund",
+      "difficulty": "funding.json v1.1.0 đã sẵn sàng"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "Cantina Security Competitions & Managed Code Bounties",
+      "platform": "Cantina.xyz",
+      "reward_text": "$10,000 - $250,000 USDC",
+      "estimated_usd": 10000.0,
+      "url": "https://cantina.xyz/opportunities",
+      "difficulty": "Security Static Review / Protocol Audits"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Immutable Bug Bounty — GitHub Scope: immutable/ts-immutable-sdk",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $10,000 USD",
+      "estimated_usd": 10000.0,
+      "url": "https://bugcrowd.com/engagements/immutable",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Twilio — GitHub Scope: segmentio, sendgrid",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/twilio",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Vercel — GitHub Scope: better-auth/better-auth, nuxt/nuxt",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/vercel",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Circle — GitHub Scope: circlefin/noble-cctp, circlefin/aptos-cctp",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/circle-bbp",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Anthropic — GitHub Scope: anthropics",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/anthropic",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Brave Software — GitHub Scope: brave/*",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/brave",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Omarchy — GitHub Scope: omacom/omarchy",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/omarchy",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Node.js — GitHub Scope: nodejs/node",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (CRITICAL)",
+      "estimated_usd": 5000.0,
+      "url": "https://hackerone.com/nodejs",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "OnlyDust — Open-Source Developer Fellowships & Ecosystem Reward Waves",
+      "platform": "OnlyDust (USDC)",
+      "reward_text": "$300 - $5,000/tháng USDC",
+      "estimated_usd": 2500.0,
+      "url": "https://www.onlydust.com/",
+      "difficulty": "OSS PR & Hackathon Scoring"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "Superteam Earn — Global AI / Dev Bounties & Grants (USDC)",
+      "platform": "Superteam Earn",
+      "reward_text": "$200 - $10,000 USDC",
+      "estimated_usd": 2000.0,
+      "url": "https://earn.superteam.fun/",
+      "difficulty": "Dev / AI Tooling / Security Bounties"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Matomo — GitHub Scope: innocraft, matomo-org",
+      "platform": "HackerOne Paid OSS",
+      "reward_text": "Cash Bounty (HIGH)",
+      "estimated_usd": 2000.0,
+      "url": "https://hackerone.com/matomo",
+      "difficulty": "Static Source Audit (HackerOne)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[tenstorrent/tt-metal ★154] [Bounty $2,000] Restore OpenVLA execution and action correctness",
+      "platform": "Tenstorrent Hardware/AI Bounty",
+      "reward_text": "$2,000 USD",
+      "estimated_usd": 2000.0,
+      "url": "https://github.com/tenstorrent/tt-metal/issues/65437",
+      "difficulty": "AI / C++ / Python (★154)"
+    },
+    {
       "stream_type": "hn_freelance",
       "title": "Ask HN: Who is hiring? (October 2025)",
       "platform": "Hacker News Hiring/Freelance",
@@ -191,6 +399,42 @@
       "difficulty": "Freelance / Contract"
     },
     {
+      "stream_type": "grant_fund",
+      "title": "Drips Wave / Stellar Wave — Chuỗi Sprint 7 ngày trả thưởng USDC cho PR được merge",
+      "platform": "Drips Network (USDC)",
+      "reward_text": "$25,000+ USDC / Wave Pool",
+      "estimated_usd": 1500.0,
+      "url": "https://www.drips.network/wave",
+      "difficulty": "7-Day OSS Sprint (Đăng ký GitHub)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[tenstorrent/tt-metal ★154] [Bounty $750] Fix sharded softmax on offset core grids",
+      "platform": "Tenstorrent Hardware/AI Bounty",
+      "reward_text": "$750 USD",
+      "estimated_usd": 750.0,
+      "url": "https://github.com/tenstorrent/tt-metal/issues/64575",
+      "difficulty": "AI / C++ / Python (★154)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[tenstorrent/tt-metal ★154] [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
+      "platform": "Tenstorrent Hardware/AI Bounty",
+      "reward_text": "$750 USD",
+      "estimated_usd": 750.0,
+      "url": "https://github.com/tenstorrent/tt-metal/issues/64647",
+      "difficulty": "AI / C++ / Python (★154)"
+    },
+    {
+      "stream_type": "grant_fund",
+      "title": "tscircuit Monthly Open-Source Maintainer & Contributor Sponsorship ($30–$700+/tháng)",
+      "platform": "tscircuit + Open Collective USD",
+      "reward_text": "$30 - $700+/tháng USD",
+      "estimated_usd": 700.0,
+      "url": "https://contributions.tscircuit.com",
+      "difficulty": "PR gộp hàng tuần (Cutoff Thứ Ba 18:00 UTC)"
+    },
+    {
       "stream_type": "github_bounty",
       "title": "[Spectral-Finance/lux ★143] Local Model Support via Ollama $400",
       "platform": "GitHub Verified Bounty",
@@ -201,174 +445,21 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[XHToken/Spark-X2.6 ★946] HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/XHToken/Spark-X2.6/issues/32",
-      "difficulty": "Open-Source PR (★946)"
+      "title": "[Miracle656/veil ★14] When the spending account cannot be moved, say how much XLM is missing",
+      "platform": "Drips / Stellar Wave (USDC)",
+      "reward_text": "$200 USDC Sprint",
+      "estimated_usd": 200.0,
+      "url": "https://github.com/Miracle656/veil/issues/1345",
+      "difficulty": "Open-Source PR (★14)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[mergeos-bounties/mergeos ★139] [300 MRG per PR] Test submitted PRs and verify bounty evidence",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/mergeos-bounties/mergeos/issues/64",
-      "difficulty": "Open-Source PR (★139)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5253",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Scottcjn/rustchain-bounties ★280] [EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13949",
-      "difficulty": "Open-Source PR (★280)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[HHS/simpler-grants-gov ★221] Create general use PaginatedTable component",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/HHS/simpler-grants-gov/issues/8011",
-      "difficulty": "Open-Source PR (★221)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 4 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5984",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[RGB-WG/rgb-core ★221] No-std version of the library",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/RGB-WG/rgb-core/issues/106",
-      "difficulty": "Open-Source PR (★221)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 2 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6032",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Ikalus1988/MisakaNet ★567] [Bounty] Answer the 4 linked question(s)",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/4998",
-      "difficulty": "Open-Source PR (★567)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Scottcjn/rustchain-bounties ★280] [Bounty] Add RustChain to Your GitHub Profile README - 2 RTC",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/515",
-      "difficulty": "Open-Source PR (★280)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[HHS/simpler-grants-gov ★221] Add pagination to Application List view page",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/HHS/simpler-grants-gov/issues/6832",
-      "difficulty": "Open-Source PR (★221)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[Scottcjn/rustchain-bounties ★280] Register in Ecosystem Contributors — 3 RTC per registration",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1575",
-      "difficulty": "Open-Source PR (★280)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[nextcloud/mail ★1065] Email accounts colors: Make sure there are no color conflicts",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$75 USD (Label: bounty)",
-      "estimated_usd": 75.0,
-      "url": "https://github.com/nextcloud/mail/issues/486",
-      "difficulty": "Open-Source PR (★1,065)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[sybil-solutions/local-ai-registry ★517] Bounty $50: recipe for Intel Arc B580 12 GB",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/216",
-      "difficulty": "Open-Source PR (★517)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[copperheadhq/copperhead ★738] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "difficulty": "Open-Source PR (★738)"
-    },
-    {
-      "stream_type": "github_bounty",
-      "title": "[sybil-solutions/local-ai-registry ★517] Bounty $50: recipe for RX 7900 XTX 24 GB",
-      "platform": "GitHub Verified Bounty",
-      "reward_text": "$50 USD (Label: bounty)",
-      "estimated_usd": 50.0,
-      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/219",
-      "difficulty": "Open-Source PR (★517)"
-    },
-    {
-      "stream_type": "remote_gig",
-      "title": "Software Engineer - Backend — Sardine",
-      "platform": "RemoteOK Global",
-      "reward_text": "$3,000,000 - $5,000,000/năm",
-      "estimated_usd": 416666.67,
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "difficulty": "Remote Contract / Full-time"
+      "title": "[naninu123/4evergent ★5] Add a shared useApiResource hook to remove duplicated fetch/error/loading logic",
+      "platform": "Drips / Stellar Wave (USDC)",
+      "reward_text": "$200 USDC Sprint",
+      "estimated_usd": 200.0,
+      "url": "https://github.com/naninu123/4evergent/issues/75",
+      "difficulty": "Open-Source PR (★5)"
     }
   ]
 }

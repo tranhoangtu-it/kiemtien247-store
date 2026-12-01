@@ -8,3 +8,4 @@ Cổng công cụ miễn phí `$0`, thư viện sản phẩm số tự động v
 - **Blog xu hướng SEO:** https://tranhoangtu-it.github.io/kiemtien247-store/blog.html
 - **Hub 7 nền tảng & Podcast RSS:** https://tranhoangtu-it.github.io/kiemtien247-store/channels/index.html
 - **JSON API Cơ hội kiếm tiền trực tiếp:** https://tranhoangtu-it.github.io/kiemtien247-store/api/live_opportunities.json
+- **FLOSS/fund Open-Source Grant Manifest:** https://tranhoangtu-it.github.io/kiemtien247-store/funding.json
