@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:51:13.389232+00:00",
+  "updated_at": "2026-12-01T15:20:42.550776+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -229,12 +229,12 @@
     },
     {
       "stream_type": "grant_fund",
-      "title": "FLOSS/fund — $1,000,000/năm Open-Source Grant (Min $10,000, dùng funding.json v1.1.0)",
-      "platform": "FLOSS/fund (dir.floss.fund)",
+      "title": "FLOSS/fund — $1,000,000/năm Open-Source Grant (ĐÃ KÝ QUỸ LIVE — Min $10,000 USD)",
+      "platform": "FLOSS/fund (dir.fundingjson.org)",
       "reward_text": "$10,000 - $100,000+ USD Grant",
       "estimated_usd": 10000.0,
-      "url": "https://dir.floss.fund",
-      "difficulty": "funding.json v1.1.0 đã sẵn sàng"
+      "url": "https://dir.fundingjson.org/view/@tranhoangtu-it.github.io/kiemtien247-store",
+      "difficulty": "ĐÃ KÝ QUỸ LIVE TRÊN FLOSS/FUND"
     },
     {
       "stream_type": "grant_fund",
@@ -445,11 +445,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5114] #106106 [$250] Navigating via link causes app to freeze",
+      "title": "[Expensify/App ★5114] #107808 [$250] Reports- Tap back button on RHP navigate to thread instead of Spend - Expenses",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106106",
+      "url": "https://github.com/Expensify/App/issues/107808",
       "difficulty": "React Native / TS (★5,114)"
     },
     {
