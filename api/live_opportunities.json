@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:50:35.857243+00:00",
+  "updated_at": "2026-12-01T07:21:50.793628+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "top_trends": [
@@ -336,12 +336,12 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[copperheadhq/copperhead ★733] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
+      "title": "[copperheadhq/copperhead ★735] Bounty: end-to-end test copperhead create (brief → clean full run) + findings report",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$50 USD (Label: bounty)",
       "estimated_usd": 50.0,
       "url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "difficulty": "Open-Source PR (★733)"
+      "difficulty": "Open-Source PR (★735)"
     },
     {
       "stream_type": "github_bounty",
