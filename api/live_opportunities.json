@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:54:03.988963+00:00",
+  "updated_at": "2026-12-02T12:25:34.887782+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5118] #106793 [$250] Travel card -\"Let's make sure it's you\" page is displayed after tapping back arrow",
+      "title": "[Expensify/App ★5118] #106264 [$250] Expense- Unable to generate PDF to download a report",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106793",
+      "url": "https://github.com/Expensify/App/issues/106264",
       "difficulty": "React Native / TS (★5,118)"
     }
   ]
