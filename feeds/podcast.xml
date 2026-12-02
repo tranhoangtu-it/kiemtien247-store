@@ -5,6 +5,27 @@
     <link>https://tranhoangtu-it.github.io/kiemtien247-store/channels/index.html#podcast</link>
     <description>12-Min Audio Episode + Show Notes</description>
     <item>
+      <title>[PODCAST] I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-i-provisioned-my-keycloak-infrastructure-with-terraform-h-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4718</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-i-provisioned-my-keycloak-infrastructure-with-terraform-h-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] The Bitter Lesson Ate Your AI Factory</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-the-bitter-lesson-ate-your-ai-factory-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4711</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'The Bitter Lesson Ate Your AI Factory'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-the-bitter-lesson-ate-your-ai-factory-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] thứ hạng của jeonbuk gặp gamba osaka</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-thu-hang-cua-jeonbuk-gap-gamba-osaka-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4704</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'thứ hạng của jeonbuk gặp gamba osaka'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-thu-hang-cua-jeonbuk-gap-gamba-osaka-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] duane reynolds sr</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-duane-reynolds-sr-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-4697</guid>
@@ -66,27 +87,6 @@
       <guid isPermaLink="false">kt247-podcast-4641</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'cloud'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-cloud-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers tau</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-cloud-sql-disaster-recovery-across-regions-one-approval-a-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4634</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-cloud-sql-disaster-recovery-across-regions-one-approval-a-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-cellgemma-model-built-to-help-accelerate-discovery-of-new-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4627</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'CellGemma – Model built to help accelerate discovery of new cancer therapies'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-cellgemma-model-built-to-help-accelerate-discovery-of-new-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] DeepMind's Model for Cancer Therapies</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-deepmind-s-model-for-cancer-therapies-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4620</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'DeepMind's Model for Cancer Therapies'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-deepmind-s-model-for-cancer-therapies-ebook</description>
     </item>
   </channel>
 </rss>
