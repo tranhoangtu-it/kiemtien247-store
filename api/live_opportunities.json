@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:39:56.273959+00:00",
+  "updated_at": "2026-12-02T07:11:15.503260+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -48,6 +48,13 @@
     },
     {
       "title": "nexu-io/opengame (TypeScript)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
+      "title": "QuixiAI/nvdriver (Rust)",
       "source": "GitHub Rising OSS",
       "geo": "GLOBAL",
       "category": "AI & Automation",
@@ -132,13 +139,6 @@
     },
     {
       "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-      "source": "Hacker News Global",
-      "geo": "GLOBAL",
-      "category": "AI & Automation",
-      "composite_score": 97.45
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
       "source": "Hacker News Global",
       "geo": "GLOBAL",
       "category": "AI & Automation",
