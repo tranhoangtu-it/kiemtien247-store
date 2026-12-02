@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:59:47.629436+00:00",
+  "updated_at": "2026-12-02T04:02:58.849255+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -175,12 +175,12 @@
     },
     {
       "stream_type": "grant_fund",
-      "title": "NLnet Foundation — NGI Zero Commons Fund (€5,000 - €50,000 EUR Không Hoàn Lại)",
+      "title": "NLnet Foundation — CodeSupply & Restack Open Calls (€5,000 - €50,000 EUR, Hạn 03/01/2027)",
       "platform": "NLnet Foundation (EU)",
       "reward_text": "€5,000 - €50,000 EUR Grant",
       "estimated_usd": 25000.0,
-      "url": "https://nlnet.nl/commonsfund/",
-      "difficulty": "Proposal kỹ thuật OSS ngắn gọn"
+      "url": "https://nlnet.nl/propose/",
+      "difficulty": "Proposal kỹ thuật OSS ngắn (Hạn 03/01/2027 12:00 CET)"
     },
     {
       "stream_type": "bug_bounty",
@@ -219,15 +219,6 @@
       "difficulty": "Static Source Audit (Bugcrowd)"
     },
     {
-      "stream_type": "bug_bounty",
-      "title": "Electroneum Legacy Blockchain: EOL — GitHub Scope: electroneum/electroneum",
-      "platform": "Bugcrowd Paid OSS",
-      "reward_text": "Tới $12,000 USD",
-      "estimated_usd": 12000.0,
-      "url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
-      "difficulty": "Static Source Audit (Bugcrowd)"
-    },
-    {
       "stream_type": "grant_fund",
       "title": "FLOSS/fund — $1,000,000/năm Open-Source Grant (ĐÃ KÝ QUỸ LIVE — Min $10,000 USD)",
       "platform": "FLOSS/fund (dir.fundingjson.org)",
@@ -262,6 +253,15 @@
       "estimated_usd": 10000.0,
       "url": "https://immunefi.com/bug-bounty/",
       "difficulty": "Smart Contract / Protocol Static Audit"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Octopus — GitHub Scope: OctopusDeploy",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $6,000 USD",
+      "estimated_usd": 6000.0,
+      "url": "https://bugcrowd.com/engagements/octopus-og",
+      "difficulty": "Static Source Audit (Bugcrowd)"
     },
     {
       "stream_type": "bug_bounty",
@@ -402,7 +402,7 @@
       "stream_type": "grant_fund",
       "title": "Drips Wave / Stellar Wave — Chuỗi Sprint 7 ngày hàng tháng trả thưởng USDC cho PR được merge",
       "platform": "Drips Network (USDC)",
-      "reward_text": "$25,000+ USDC / Wave Pool",
+      "reward_text": "$75,000 USDC / Wave Pool (7 ngày)",
       "estimated_usd": 1500.0,
       "url": "https://www.drips.network/wave/stellar",
       "difficulty": "Monthly 7-Day OSS Sprint (Đăng ký GitHub)"
