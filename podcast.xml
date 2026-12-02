@@ -8,6 +8,13 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] hồ hùng anh</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-ho-hung-anh-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4564</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'hồ hùng anh'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-ho-hung-anh-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] weather las vegas</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-weather-las-vegas-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-4557</guid>
@@ -83,13 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-4487</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'OpenMono: The open-source mono font'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-openmono-the-open-source-mono-font-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] jalen brunson</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-jalen-brunson-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4480</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'jalen brunson'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-jalen-brunson-ebook</description>
     </item>
   </channel>
 </rss>
