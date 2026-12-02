@@ -8,6 +8,13 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] mass lottery</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-mass-lottery-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4655</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'mass lottery'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-mass-lottery-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] acl two</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-acl-two-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-4648</guid>
@@ -83,13 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-4578</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'cầu'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-cau-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] ducks</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-ducks-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4571</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'ducks'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-ducks-ebook</description>
     </item>
   </channel>
 </rss>
