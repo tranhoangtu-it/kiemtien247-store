@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:16:48.347412+00:00",
+  "updated_at": "2026-12-02T09:48:14.312853+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5117] #108281 [$250] [Sentry: APP-PPW] TrackExpense submits empty draft expense and returns 666 (Missing currency)",
+      "title": "[Expensify/App ★5117] #107116 [$250] Command+C intermittently fails to copy selected text from the composer",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/108281",
+      "url": "https://github.com/Expensify/App/issues/107116",
       "difficulty": "React Native / TS (★5,117)"
     }
   ]
