@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:28:29.674759+00:00",
+  "updated_at": "2026-12-02T03:59:47.629436+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -211,20 +211,20 @@
     },
     {
       "stream_type": "bug_bounty",
-      "title": "Electroneum Legacy Blockchain: EOL — GitHub Scope: electroneum/electroneum",
-      "platform": "Bugcrowd Paid OSS",
-      "reward_text": "Tới $12,000 USD",
-      "estimated_usd": 12000.0,
-      "url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
-      "difficulty": "Static Source Audit (Bugcrowd)"
-    },
-    {
-      "stream_type": "bug_bounty",
       "title": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain — GitHub Scope: electroneum/electroneum-sc",
       "platform": "Bugcrowd Paid OSS",
       "reward_text": "Tới $12,000 USD",
       "estimated_usd": 12000.0,
       "url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
+      "difficulty": "Static Source Audit (Bugcrowd)"
+    },
+    {
+      "stream_type": "bug_bounty",
+      "title": "Electroneum Legacy Blockchain: EOL — GitHub Scope: electroneum/electroneum",
+      "platform": "Bugcrowd Paid OSS",
+      "reward_text": "Tới $12,000 USD",
+      "estimated_usd": 12000.0,
+      "url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
       "difficulty": "Static Source Audit (Bugcrowd)"
     },
     {
