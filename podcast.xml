@@ -8,6 +8,20 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] cloud</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-cloud-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4641</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'cloud'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-cloud-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers tau</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-cloud-sql-disaster-recovery-across-regions-one-approval-a-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-4634</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/global-cloud-sql-disaster-recovery-across-regions-one-approval-a-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-cellgemma-model-built-to-help-accelerate-discovery-of-new-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-4627</guid>
@@ -76,20 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-4564</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'hồ hùng anh'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/vn-ho-hung-anh-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] weather las vegas</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-weather-las-vegas-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4557</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'weather las vegas'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-weather-las-vegas-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] josh green</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-josh-green-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-4550</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'josh green'. | CTA: Link tài liệu trong Show Notes: https://harvey-sox-burke-representation.trycloudflare.com/funnel/us-josh-green-ebook</description>
     </item>
   </channel>
 </rss>

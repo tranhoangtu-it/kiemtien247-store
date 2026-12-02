@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:48:14.312853+00:00",
+  "updated_at": "2026-12-02T10:19:39.678910+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -328,12 +328,12 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[microg/GmsCore ★15574] [BOUNTY] WearOS Support [$2340]",
+      "title": "[microg/GmsCore ★15575] [BOUNTY] WearOS Support [$2340]",
       "platform": "GitHub Verified Bounty",
       "reward_text": "$2,340 USD (Label: bounty)",
       "estimated_usd": 2340.0,
       "url": "https://github.com/microg/GmsCore/issues/2843",
-      "difficulty": "Open-Source PR (★15,574)"
+      "difficulty": "Open-Source PR (★15,575)"
     },
     {
       "stream_type": "grant_fund",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5117] #107116 [$250] Command+C intermittently fails to copy selected text from the composer",
+      "title": "[Expensify/App ★5117] #107818 [$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/107116",
+      "url": "https://github.com/Expensify/App/issues/107818",
       "difficulty": "React Native / TS (★5,117)"
     }
   ]
