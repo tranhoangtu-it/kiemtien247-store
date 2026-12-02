@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:03:27.331845+00:00",
+  "updated_at": "2026-12-02T04:34:42.070191+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -346,12 +346,12 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[tenstorrent/tt-metal ★154] [Bounty $2,000] Restore OpenVLA execution and action correctness",
+      "title": "[tenstorrent/tt-metal ★155] [Bounty $2,000] Restore OpenVLA execution and action correctness",
       "platform": "Tenstorrent Hardware/AI Bounty",
       "reward_text": "$2,000 USD",
       "estimated_usd": 2000.0,
       "url": "https://github.com/tenstorrent/tt-metal/issues/65437",
-      "difficulty": "AI / C++ / Python (★154)"
+      "difficulty": "AI / C++ / Python (★155)"
     },
     {
       "stream_type": "hn_freelance",
@@ -409,21 +409,21 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[tenstorrent/tt-metal ★154] [Bounty $750] Fix sharded softmax on offset core grids",
+      "title": "[tenstorrent/tt-metal ★155] [Bounty $750] Fix sharded softmax on offset core grids",
       "platform": "Tenstorrent Hardware/AI Bounty",
       "reward_text": "$750 USD",
       "estimated_usd": 750.0,
       "url": "https://github.com/tenstorrent/tt-metal/issues/64575",
-      "difficulty": "AI / C++ / Python (★154)"
+      "difficulty": "AI / C++ / Python (★155)"
     },
     {
       "stream_type": "github_bounty",
-      "title": "[tenstorrent/tt-metal ★154] [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
+      "title": "[tenstorrent/tt-metal ★155] [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
       "platform": "Tenstorrent Hardware/AI Bounty",
       "reward_text": "$750 USD",
       "estimated_usd": 750.0,
       "url": "https://github.com/tenstorrent/tt-metal/issues/64647",
-      "difficulty": "AI / C++ / Python (★154)"
+      "difficulty": "AI / C++ / Python (★155)"
     },
     {
       "stream_type": "grant_fund",
@@ -445,20 +445,20 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5117] #106793 [$250] Travel card -\"Let's make sure it's you\" page is displayed after tapping back arrow",
-      "platform": "Expensify GitHub Bounty (Upwork USD)",
-      "reward_text": "$250 USD",
-      "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106793",
-      "difficulty": "React Native / TS (★5,117)"
-    },
-    {
-      "stream_type": "github_bounty",
       "title": "[Expensify/App ★5117] #107818 [$250] mWeb-Login- Switch accounts modal contains 2 blue lines on the top",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
       "url": "https://github.com/Expensify/App/issues/107818",
+      "difficulty": "React Native / TS (★5,117)"
+    },
+    {
+      "stream_type": "github_bounty",
+      "title": "[Expensify/App ★5117] #108281 [$250] [Sentry: APP-PPW] TrackExpense submits empty draft expense and returns 666 (Missing currency)",
+      "platform": "Expensify GitHub Bounty (Upwork USD)",
+      "reward_text": "$250 USD",
+      "estimated_usd": 250.0,
+      "url": "https://github.com/Expensify/App/issues/108281",
       "difficulty": "React Native / TS (★5,117)"
     }
   ]
