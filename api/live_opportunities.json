@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:49:39.371378+00:00",
+  "updated_at": "2026-12-03T09:21:12.996405+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5120] #106782 [$250] Web - App does not goes through the sign on page after press Invalidate",
+      "title": "[Expensify/App ★5120] #107808 [$250] Reports- Tap back button on RHP navigate to thread instead of Spend - Expenses",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/106782",
+      "url": "https://github.com/Expensify/App/issues/107808",
       "difficulty": "React Native / TS (★5,120)"
     }
   ]
