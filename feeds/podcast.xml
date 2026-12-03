@@ -5,6 +5,20 @@
     <link>https://tranhoangtu-it.github.io/kiemtien247-store/channels/index.html#podcast</link>
     <description>12-Min Audio Episode + Show Notes</description>
     <item>
+      <title>[PODCAST] captain marvel</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-captain-marvel-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-5271</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'captain marvel'. | CTA: Link tài liệu trong Show Notes: https://runtime-message-coordinator-considering.trycloudflare.com/funnel/us-captain-marvel-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] We moved 1.7 TB off pgvector to our own Rust search engine</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-we-moved-1-7-tb-off-pgvector-to-our-own-rust-search-engin-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-5264</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'We moved 1.7 TB off pgvector to our own Rust search engine'. | CTA: Link tài liệu trong Show Notes: https://runtime-message-coordinator-considering.trycloudflare.com/funnel/global-we-moved-1-7-tb-off-pgvector-to-our-own-rust-search-engin-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] btc</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-btc-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-5257</guid>
@@ -73,20 +87,6 @@
       <guid isPermaLink="false">kt247-podcast-5194</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'Agent Harnesses Need Their eBPF'. | CTA: Link tài liệu trong Show Notes: https://runtime-message-coordinator-considering.trycloudflare.com/funnel/global-agent-harnesses-need-their-ebpf-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] texas a&amp;m basketball</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-texas-a-m-basketball-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-5187</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'texas a&amp;m basketball'. | CTA: Link tài liệu trong Show Notes: https://runtime-message-coordinator-considering.trycloudflare.com/funnel/us-texas-a-m-basketball-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] amazing race</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-amazing-race-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-5180</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'amazing race'. | CTA: Link tài liệu trong Show Notes: https://runtime-message-coordinator-considering.trycloudflare.com/funnel/us-amazing-race-ebook</description>
     </item>
   </channel>
 </rss>
