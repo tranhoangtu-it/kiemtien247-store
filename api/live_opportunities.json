@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:30:06.165958+00:00",
+  "updated_at": "2026-12-03T13:01:36.711335+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5120] #108281 [$250] [Sentry: APP-PPW] TrackExpense submits empty draft expense and returns 666 (Missing currency)",
+      "title": "[Expensify/App ★5120] #107452 [$250] Changing an approval workflow can reassign a pending report to its submitter, even when self-approval is disabled.",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/108281",
+      "url": "https://github.com/Expensify/App/issues/107452",
       "difficulty": "React Native / TS (★5,120)"
     }
   ]
