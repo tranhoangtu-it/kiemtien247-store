@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:46:20.974499+00:00",
+  "updated_at": "2026-12-03T08:18:02.931948+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -454,11 +454,11 @@
     },
     {
       "stream_type": "github_bounty",
-      "title": "[Expensify/App ★5120] #107452 [$250] Changing an approval workflow can reassign a pending report to its submitter, even when self-approval is disabled.",
+      "title": "[Expensify/App ★5120] #106793 [$250] Travel card -\"Let's make sure it's you\" page is displayed after tapping back arrow",
       "platform": "Expensify GitHub Bounty (Upwork USD)",
       "reward_text": "$250 USD",
       "estimated_usd": 250.0,
-      "url": "https://github.com/Expensify/App/issues/107452",
+      "url": "https://github.com/Expensify/App/issues/106793",
       "difficulty": "React Native / TS (★5,120)"
     }
   ]
