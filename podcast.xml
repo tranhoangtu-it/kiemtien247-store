@@ -8,6 +8,20 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] marcus jones</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-marcus-jones-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-5894</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'marcus jones'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-marcus-jones-ebook</description>
+    </item>
+    <item>
+      <title>[PODCAST] Steer Your Coding Agents, Don't Babysit Them</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-steer-your-coding-agents-don-t-babysit-them-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-5887</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'Steer Your Coding Agents, Don't Babysit Them'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/global-steer-your-coding-agents-don-t-babysit-them-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] eli stowers</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-eli-stowers-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-5880</guid>
@@ -76,20 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-5817</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'ja'marr chase'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-ja-marr-chase-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] giants qb</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-giants-qb-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-5810</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'giants qb'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-giants-qb-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] dre greenlaw</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-dre-greenlaw-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-5803</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'dre greenlaw'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-dre-greenlaw-ebook</description>
     </item>
   </channel>
 </rss>
