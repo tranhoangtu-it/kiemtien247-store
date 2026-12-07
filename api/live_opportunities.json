@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:34:58.852078+00:00",
+  "updated_at": "2026-12-07T14:06:47.685747+00:00",
   "store_url": "https://tranhoangtu-it.github.io/kiemtien247-store/",
   "tools_url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html",
   "funding_manifest_url": "https://tranhoangtu-it.github.io/kiemtien247-store/funding.json",
@@ -75,6 +75,13 @@
       "composite_score": 97.9
     },
     {
+      "title": "wrong-nebula/sculta (Rust)",
+      "source": "GitHub Rising OSS",
+      "geo": "GLOBAL",
+      "category": "AI & Automation",
+      "composite_score": 97.9
+    },
+    {
       "title": "30 minutes, they said 😅",
       "source": "Dev.to Builder Trends",
       "geo": "GLOBAL",
@@ -132,13 +139,6 @@
     },
     {
       "title": "Silently degrading the model's capabilities IS sabotage",
-      "source": "Hacker News Global",
-      "geo": "GLOBAL",
-      "category": "AI & Automation",
-      "composite_score": 97.45
-    },
-    {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
       "source": "Hacker News Global",
       "geo": "GLOBAL",
       "category": "AI & Automation",
