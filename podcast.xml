@@ -8,6 +8,13 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] c n n news</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-c-n-n-news-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-6517</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'c n n news'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-c-n-n-news-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] Disruption with GitHub Actions</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-disruption-with-github-actions-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-6510</guid>
@@ -83,13 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-6440</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'anjali'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-anjali-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] u17 mali</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-u17-mali-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-6433</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'u17 mali'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/vn-u17-mali-ebook</description>
     </item>
   </channel>
 </rss>
