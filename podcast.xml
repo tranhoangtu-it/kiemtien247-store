@@ -8,6 +8,13 @@
     <itunes:explicit>false</itunes:explicit>
     <description>Kịch bản Podcast &amp; Show Notes tự động hóa $0-capital từ KiemTien247 OS.</description>
     <item>
+      <title>[PODCAST] shaq</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-shaq-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-6713</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'shaq'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-shaq-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] Who Tests the Tests? Building an Open Source Test Quality Analyzer</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/global-who-tests-the-tests-building-an-open-source-test-quality-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-6706</guid>
@@ -83,13 +90,6 @@
       <guid isPermaLink="false">kt247-podcast-6636</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'boston blue'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-boston-blue-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] tổng công ty cảng hàng không việt nam</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/vn-tong-cong-ty-cang-hang-khong-viet-nam-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-6629</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'tổng công ty cảng hàng không việt nam'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/vn-tong-cong-ty-cang-hang-khong-viet-nam-ebook</description>
     </item>
   </channel>
 </rss>
