@@ -5,6 +5,13 @@
     <link>https://tranhoangtu-it.github.io/kiemtien247-store/channels/index.html#podcast</link>
     <description>12-Min Audio Episode + Show Notes</description>
     <item>
+      <title>[PODCAST] jobs</title>
+      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-jobs-ebook.html</link>
+      <guid isPermaLink="false">kt247-podcast-6818</guid>
+      <category>podcast</category>
+      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'jobs'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-jobs-ebook</description>
+    </item>
+    <item>
       <title>[PODCAST] tennis</title>
       <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-tennis-ebook.html</link>
       <guid isPermaLink="false">kt247-podcast-6811</guid>
@@ -80,13 +87,6 @@
       <guid isPermaLink="false">kt247-podcast-6741</guid>
       <category>podcast</category>
       <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'turkish airlines'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-turkish-airlines-ebook</description>
-    </item>
-    <item>
-      <title>[PODCAST] jon stewart</title>
-      <link>https://tranhoangtu-it.github.io/kiemtien247-store/products/us-jon-stewart-ebook.html</link>
-      <guid isPermaLink="false">kt247-podcast-6734</guid>
-      <category>podcast</category>
-      <description>AUDIO INTRO (0:00-0:45): Chào mừng đến với KiemTien247 Audio — hôm nay chúng ta mổ xẻ cơ hội triệu đô quanh 'jon stewart'. | CTA: Link tài liệu trong Show Notes: https://notifications-est-meanwhile-florence.trycloudflare.com/funnel/us-jon-stewart-ebook</description>
     </item>
   </channel>
 </rss>
